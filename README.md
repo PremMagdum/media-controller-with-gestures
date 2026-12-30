@@ -281,3 +281,9 @@ tests/         pytest suite
 ## Built with
 
 Python · OpenCV · MediaPipe Tasks · scikit-learn · PyAutoGUI · pycaw · pytest
+
+## Credit
+
+I wrote the core logic (gesture rules, state machines, metrics, ML features and validation, volume dial). AI
+assistance was used for boilerplate such as the webcam loop, tool and test scaffolding, and for help with
+analysis and documentation.
