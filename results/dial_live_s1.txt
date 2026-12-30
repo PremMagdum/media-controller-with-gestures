@@ -1,0 +1,87 @@
+Running in LIVE (pressing media keys) with the ml classifier (triggers: INDEX_POINT, THUMBS_UP)... press 'q' in the video window to quit.
+Fail-safe: move the mouse to a screen corner to stop PyAutoGUI.
+Volume dial ON (REAL volume): hold an OK sign for 300 ms to enter. Volume now 0.28
+DIAL ON   (pose held 329 ms), volume held at 0.28
+PICKED UP after 687 ms at 0.28
+DIAL OFF  after 3.7 s (still for 2 s, picked up), volume 0.29
+DIAL ON   (pose held 329 ms), volume held at 0.29
+PICKED UP after 656 ms at 0.29
+DIAL OFF  after 4.0 s (still for 2 s, picked up), volume 0.67
+DIAL ON   (pose held 313 ms), volume held at 0.67
+PICKED UP after 578 ms at 0.67
+DIAL OFF  after 3.0 s (still for 2 s, picked up), volume 0.28
+DIAL ON   (pose held 328 ms), volume held at 0.28
+PICKED UP after 437 ms at 0.28
+DIAL OFF  after 3.2 s (still for 2 s, picked up), volume 0.67
+DIAL ON   (pose held 312 ms), volume held at 0.67
+PICKED UP after 563 ms at 0.67
+DIAL OFF  after 4.6 s (still for 2 s, picked up), volume 0.32
+DIAL ON   (pose held 312 ms), volume held at 0.32
+PICKED UP after 391 ms at 0.32
+DIAL OFF  after 3.8 s (still for 2 s, picked up), volume 0.64
+DIAL ON   (pose held 328 ms), volume held at 0.64
+PICKED UP after 469 ms at 0.64
+DIAL OFF  after 3.2 s (still for 2 s, picked up), volume 0.32
+DIAL ON   (pose held 313 ms), volume held at 0.32
+PICKED UP after 94 ms at 0.32
+DIAL OFF  after 3.2 s (still for 2 s, picked up), volume 0.67
+DIAL ON   (pose held 328 ms), volume held at 0.67
+PICKED UP after 406 ms at 0.67
+DIAL OFF  after 3.6 s (still for 2 s, picked up), volume 0.33
+DIAL ON   (pose held 313 ms), volume held at 0.33
+PICKED UP after 250 ms at 0.33
+DIAL OFF  after 2.7 s (still for 2 s, picked up), volume 0.70
+DIAL ON   (pose held 312 ms), volume held at 0.70
+PICKED UP after 547 ms at 0.70
+DIAL OFF  after 4.1 s (still for 2 s, picked up), volume 0.32
+DIAL ON   (pose held 328 ms), volume held at 0.32
+PICKED UP after 406 ms at 0.34
+DIAL OFF  after 3.5 s (still for 2 s, picked up), volume 0.66
+DIAL ON   (pose held 328 ms), volume held at 0.66
+PICKED UP after 406 ms at 0.66
+DIAL OFF  after 2.7 s (still for 2 s, picked up), volume 0.32
+DIAL ON   (pose held 344 ms), volume held at 0.32
+PICKED UP after 453 ms at 0.32
+DIAL OFF  after 3.1 s (still for 2 s, picked up), volume 0.69
+DIAL ON   (pose held 328 ms), volume held at 0.69
+PICKED UP after 437 ms at 0.66
+DIAL OFF  after 3.5 s (still for 2 s, picked up), volume 0.31
+DIAL ON   (pose held 329 ms), volume held at 0.31
+PICKED UP after 406 ms at 0.34
+DIAL OFF  after 3.2 s (still for 2 s, picked up), volume 0.66
+DIAL ON   (pose held 328 ms), volume held at 0.66
+PICKED UP after 594 ms at 0.66
+DIAL OFF  after 4.0 s (still for 2 s, picked up), volume 0.34
+DIAL ON   (pose held 328 ms), volume held at 0.34
+PICKED UP after 328 ms at 0.41
+DIAL OFF  after 3.2 s (still for 2 s, picked up), volume 0.66
+DIAL ON   (pose held 328 ms), volume held at 0.66
+PICKED UP after 562 ms at 0.66
+DIAL OFF  after 4.2 s (still for 2 s, picked up), volume 0.38
+DIAL ON   (pose held 328 ms), volume held at 0.38
+PICKED UP after 391 ms at 0.42
+DIAL OFF  after 4.1 s (still for 2 s, picked up), volume 0.66
+DIAL ON   (pose held 328 ms), volume held at 0.66
+PICKED UP after 406 ms at 0.66
+DIAL OFF  after 3.1 s (still for 2 s, picked up), volume 0.33
+ACTION #1: THUMBS_UP -> pressed playpause  (235 ms after detection started)
+ACTION #2: INDEX_POINT -> pressed nexttrack  (250 ms after detection started)
+ACTION #3: INDEX_POINT -> pressed nexttrack  (250 ms after detection started)
+ACTION #4: THUMBS_UP -> pressed playpause  (234 ms after detection started)
+ACTION #5: THUMBS_UP -> pressed playpause  (250 ms after detection started)
+ACTION #6: THUMBS_UP -> pressed playpause  (250 ms after detection started)
+ACTION #7: INDEX_POINT -> pressed nexttrack  (266 ms after detection started)
+ACTION #8: INDEX_POINT -> pressed nexttrack  (234 ms after detection started)
+ACTION #9: THUMBS_UP -> pressed playpause  (235 ms after detection started)
+ACTION #10: INDEX_POINT -> pressed nexttrack  (235 ms after detection started)
+ACTION #11: THUMBS_UP -> pressed playpause  (250 ms after detection started)
+ACTION #12: THUMBS_UP -> pressed playpause  (234 ms after detection started)
+ACTION #13: INDEX_POINT -> pressed nexttrack  (235 ms after detection started)
+ACTION #14: INDEX_POINT -> pressed nexttrack  (234 ms after detection started)
+ACTION #15: INDEX_POINT -> pressed nexttrack  (234 ms after detection started)
+ACTION #16: INDEX_POINT -> pressed nexttrack  (250 ms after detection started)
+ACTION #17: THUMBS_UP -> pressed playpause  (250 ms after detection started)
+ACTION #18: THUMBS_UP -> pressed playpause  (235 ms after detection started)
+ACTION #19: INDEX_POINT -> pressed nexttrack  (235 ms after detection started)
+ACTION #20: THUMBS_UP -> pressed playpause  (234 ms after detection started)
+ACTION #21: THUMBS_UP -> pressed playpause  (265 ms after detection started)

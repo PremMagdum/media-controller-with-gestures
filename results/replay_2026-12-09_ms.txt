@@ -1,0 +1,128 @@
+
+=== hard_dim.csv  (clip: hard, 385 frames, 35.2 s, hand 100%) ===
+Classifier accuracy (frames with a hand):
+  FIST            74/74    100.0%
+  INDEX_POINT     82/83     98.8%
+  NONE           119/120    99.2%
+  OPEN_PALM      107/108    99.1%
+  overall        382/385    99.2%
+  most common mistakes (true->predicted): OPEN_PALM->NONE x1, INDEX_POINT->FIST x1, NONE->INDEX_POINT x1
+Triggers (0 intended attempts, grace 500 ms):
+  controller             fired false false/min hits wrong missed  delay mean/median
+  naive (no debounce)        3     3      5.11    0     0      0                  -
+  (a) re-fire 3 fr           9     9     15.33    0     0      0                  -
+  (a) re-fire 5 fr           8     8     13.62    0     0      0                  -
+  (a) re-fire 8 fr           7     7     11.92    0     0      0                  -
+  (b) release 3 fr           2     2      3.41    0     0      0                  -
+  (b) release 5 fr           2     2      3.41    0     0      0                  -
+  (b) release 8 fr           2     2      3.41    0     0      0                  -
+  (b) release 220 ms         2     2      3.41    0     0      0                  -
+
+=== hard_far.csv  (clip: hard, 1304 frames, 43.3 s, hand 100%) ===
+Classifier accuracy (frames with a hand):
+  FIST           250/254    98.4%
+  INDEX_POINT    414/414   100.0%
+  NONE           334/339    98.5%
+  OPEN_PALM      292/297    98.3%
+  overall       1290/1304   98.9%
+  most common mistakes (true->predicted): NONE->OPEN_PALM x5, OPEN_PALM->INDEX_POINT x4, FIST->INDEX_POINT x3
+Triggers (0 intended attempts, grace 500 ms):
+  controller             fired false false/min hits wrong missed  delay mean/median
+  naive (no debounce)        7     7      9.70    0     0      0                  -
+  (a) re-fire 3 fr          15    15     20.78    0     0      0                  -
+  (a) re-fire 5 fr          15    15     20.78    0     0      0                  -
+  (a) re-fire 8 fr          14    14     19.39    0     0      0                  -
+  (b) release 3 fr           2     2      2.77    0     0      0                  -
+  (b) release 5 fr           2     2      2.77    0     0      0                  -
+  (b) release 8 fr           2     2      2.77    0     0      0                  -
+  (b) release 220 ms         2     2      2.77    0     0      0                  -
+
+=== hard_other_hand.csv  (clip: hard, 929 frames, 30.8 s, hand 100%) ===
+Classifier accuracy (frames with a hand):
+  FIST           212/214    99.1%
+  INDEX_POINT    222/222   100.0%
+  NONE           266/266   100.0%
+  OPEN_PALM      226/227    99.6%
+  overall        926/929    99.7%
+  most common mistakes (true->predicted): FIST->INDEX_POINT x2, OPEN_PALM->INDEX_POINT x1
+Triggers (0 intended attempts, grace 500 ms):
+  controller             fired false false/min hits wrong missed  delay mean/median
+  naive (no debounce)        2     2      3.89    0     0      0                  -
+  (a) re-fire 3 fr          10    10     19.45    0     0      0                  -
+  (a) re-fire 5 fr           9     9     17.51    0     0      0                  -
+  (a) re-fire 8 fr           9     9     17.51    0     0      0                  -
+  (b) release 3 fr           1     1      1.95    0     0      0                  -
+  (b) release 5 fr           1     1      1.95    0     0      0                  -
+  (b) release 8 fr           1     1      1.95    0     0      0                  -
+  (b) release 220 ms         1     1      1.95    0     0      0                  -
+
+=== hard_tilted.csv  (clip: hard, 1078 frames, 35.8 s, hand 100%) ===
+Classifier accuracy (frames with a hand):
+  FIST           212/212   100.0%
+  INDEX_POINT    206/206   100.0%
+  NONE           395/396    99.7%
+  OPEN_PALM      261/264    98.9%
+  overall       1074/1078   99.6%
+  most common mistakes (true->predicted): OPEN_PALM->INDEX_POINT x2, OPEN_PALM->NONE x1, NONE->FIST x1
+Triggers (0 intended attempts, grace 500 ms):
+  controller             fired false false/min hits wrong missed  delay mean/median
+  naive (no debounce)        2     2      3.35    0     0      0                  -
+  (a) re-fire 3 fr          10    10     16.76    0     0      0                  -
+  (a) re-fire 5 fr          10    10     16.76    0     0      0                  -
+  (a) re-fire 8 fr           9     9     15.09    0     0      0                  -
+  (b) release 3 fr           2     2      3.35    0     0      0                  -
+  (b) release 5 fr           2     2      3.35    0     0      0                  -
+  (b) release 8 fr           2     2      3.35    0     0      0                  -
+  (b) release 220 ms         2     2      3.35    0     0      0                  -
+
+=== held.csv  (clip: held, 2040 frames, 67.9 s, hand 100%) ===
+Classifier accuracy (frames with a hand):
+  FIST           459/463    99.1%
+  INDEX_POINT    456/464    98.3%
+  NONE           624/624   100.0%
+  OPEN_PALM      487/489    99.6%
+  overall       2026/2040   99.3%
+  most common mistakes (true->predicted): INDEX_POINT->FIST x6, FIST->NONE x4, OPEN_PALM->INDEX_POINT x2
+Triggers (0 intended attempts, grace 500 ms):
+  controller             fired false false/min hits wrong missed  delay mean/median
+  naive (no debounce)        4     4      3.54    0     0      0                  -
+  (a) re-fire 3 fr          20    20     17.68    0     0      0                  -
+  (a) re-fire 5 fr          20    20     17.68    0     0      0                  -
+  (a) re-fire 8 fr          19    19     16.80    0     0      0                  -
+  (b) release 3 fr           3     3      2.65    0     0      0                  -
+  (b) release 5 fr           3     3      2.65    0     0      0                  -
+  (b) release 8 fr           3     3      2.65    0     0      0                  -
+  (b) release 220 ms         3     3      2.65    0     0      0                  -
+
+=== intended.csv  (clip: intended, 3361 frames, 111.7 s, hand 98%) ===
+Classifier accuracy (frames with a hand):
+  INDEX_POINT    477/1389   34.3%
+  OPEN_PALM      546/1914   28.5%
+  overall       1023/3303   31.0%
+  most common mistakes (true->predicted): OPEN_PALM->FIST x1109, INDEX_POINT->FIST x890, OPEN_PALM->NONE x172
+Triggers (19 intended attempts, grace 500 ms):
+  controller             fired false false/min hits wrong missed  delay mean/median
+  naive (no debounce)       51    21     11.28   14     4      1         84 / 93 ms
+  (a) re-fire 3 fr          32     7      3.76   18     1      0       223 / 156 ms
+  (a) re-fire 5 fr          29     7      3.76   19     0      0       289 / 219 ms
+  (a) re-fire 8 fr          25     7      3.76   18     0      1       321 / 328 ms
+  (b) release 3 fr          28     9      4.83   17     1      1       154 / 156 ms
+  (b) release 5 fr          27     9      4.83   18     0      1       220 / 219 ms
+  (b) release 8 fr          25     7      3.76   18     0      1       321 / 328 ms
+  (b) release 220 ms        25     7      3.76   18     0      1       330 / 329 ms
+
+=== not_trying.csv  (clip: not_trying, 3681 frames, 122.3 s, hand 93%) ===
+Classifier accuracy (frames with a hand):
+  NONE           829/3428   24.2%
+  overall        829/3428   24.2%
+  most common mistakes (true->predicted): NONE->OPEN_PALM x997, NONE->FIST x889, NONE->INDEX_POINT x713
+Triggers (0 intended attempts, grace 500 ms):
+  controller             fired false false/min hits wrong missed  delay mean/median
+  naive (no debounce)      119   119     58.37    0     0      0                  -
+  (a) re-fire 3 fr          55    55     26.98    0     0      0                  -
+  (a) re-fire 5 fr          51    51     25.01    0     0      0                  -
+  (a) re-fire 8 fr          39    39     19.13    0     0      0                  -
+  (b) release 3 fr          50    50     24.52    0     0      0                  -
+  (b) release 5 fr          44    44     21.58    0     0      0                  -
+  (b) release 8 fr          33    33     16.19    0     0      0                  -
+  (b) release 220 ms        33    33     16.19    0     0      0                  -

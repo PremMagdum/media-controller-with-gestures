@@ -1,0 +1,64 @@
+Model: models\gesture_rf.joblib
+
+Clip val_back_of_hand: 2777 frames, accuracy 93.3%
+  OPEN_PALM     74.6%  (481 frames)
+  INDEX_POINT   99.6%  (496 frames)
+  FIST         100.0%  (641 frames)
+  THUMBS_UP    100.0%  (604 frames)
+  NONE          88.6%  (555 frames)
+  confusion (rows = true, columns = predicted):
+                OPEN_P  INDEX_    FIST  THUMBS    NONE
+  OPEN_PALM        359       0       2       0     120
+  INDEX_POINT        0     494       2       0       0
+  FIST               0       0     641       0       0
+  THUMBS_UP          0       0       0     604       0
+  NONE              61       2       0       0     492
+
+Clip val_left_hand: 2836 frames, accuracy 96.1%
+  OPEN_PALM     99.8%  (519 frames)
+  INDEX_POINT   99.8%  (486 frames)
+  FIST          98.2%  (772 frames)
+  THUMBS_UP    100.0%  (510 frames)
+  NONE          82.7%  (549 frames)
+  confusion (rows = true, columns = predicted):
+                OPEN_P  INDEX_    FIST  THUMBS    NONE
+  OPEN_PALM        518       0       0       0       1
+  INDEX_POINT        0     485       0       0       1
+  FIST               0      14     758       0       0
+  THUMBS_UP          0       0       0     510       0
+  NONE              94       1       0       0     454
+
+Clip val_normal: 2768 frames, accuracy 99.3%
+  OPEN_PALM     99.3%  (457 frames)
+  INDEX_POINT  100.0%  (478 frames)
+  FIST          99.8%  (605 frames)
+  THUMBS_UP    100.0%  (635 frames)
+  NONE          97.6%  (593 frames)
+  confusion (rows = true, columns = predicted):
+                OPEN_P  INDEX_    FIST  THUMBS    NONE
+  OPEN_PALM        454       0       1       0       2
+  INDEX_POINT        0     478       0       0       0
+  FIST               0       0     604       0       1
+  THUMBS_UP          0       0       0     635       0
+  NONE              14       0       0       0     579
+
+Clip val_tilted: 2972 frames, accuracy 81.5%
+  OPEN_PALM     92.2%  (526 frames)
+  INDEX_POINT   83.9%  (492 frames)
+  FIST         100.0%  (755 frames)
+  THUMBS_UP    100.0%  (490 frames)
+  NONE          39.5%  (709 frames)
+  confusion (rows = true, columns = predicted):
+                OPEN_P  INDEX_    FIST  THUMBS    NONE
+  OPEN_PALM        485       0      34       2       5
+  INDEX_POINT        0     413      71       0       8
+  FIST               0       0     755       0       0
+  THUMBS_UP          0       0       0     490       0
+  NONE             264       0      97      68     280
+
+Summary (accuracy on hand frames):
+  val_back_of_hand    93.3%
+  val_left_hand       96.1%
+  val_normal          99.3%
+  val_tilted          81.5%
+  mean                92.6%

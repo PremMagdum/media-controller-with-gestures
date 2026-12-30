@@ -1,0 +1,11 @@
+# Packages this project needs. Install with:  pip install -r requirements.txt
+opencv-python   # webcam capture, image handling, drawing on frames
+mediapipe==1.4.0  # Google's pretrained hand-landmark model (21 points per hand). Pinned: 1.3.0's DLL is blocked by Windows Smart App Control (2026-12-12)
+pyautogui       # simulates media key presses
+pytest          # automated tests
+# ML classifier
+scikit-learn==1.9.1  # ML (RandomForest, confusion matrix). Pinned: 1.10.0 is blocked by Windows Smart App Control
+pandas          # data tables (handy for exploring the CSVs)
+joblib          # save/load the trained model to a file
+# Volume dial
+pycaw           # read/set the Windows master volume

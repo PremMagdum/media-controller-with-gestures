@@ -1,0 +1,47 @@
+Training data: 8894 frames, sessions ['s1', 's2', 's3']
+
+Held out s1: 4289 frames, accuracy 99.8%
+  OPEN_PALM     99.7%  (865 frames)
+  INDEX_POINT   99.6%  (701 frames)
+  FIST         100.0%  (902 frames)
+  THUMBS_UP    100.0%  (953 frames)
+  NONE          99.7%  (868 frames)
+  confusion (rows = true, columns = predicted):
+                OPEN_P  INDEX_    FIST  THUMBS    NONE
+  OPEN_PALM        862       0       1       0       2
+  INDEX_POINT        0     698       3       0       0
+  FIST               0       0     902       0       0
+  THUMBS_UP          0       0       0     953       0
+  NONE               0       1       2       0     865
+
+Held out s2: 2919 frames, accuracy 99.3%
+  OPEN_PALM    100.0%  (588 frames)
+  INDEX_POINT  100.0%  (515 frames)
+  FIST          99.3%  (564 frames)
+  THUMBS_UP     97.4%  (617 frames)
+  NONE         100.0%  (635 frames)
+  confusion (rows = true, columns = predicted):
+                OPEN_P  INDEX_    FIST  THUMBS    NONE
+  OPEN_PALM        588       0       0       0       0
+  INDEX_POINT        0     515       0       0       0
+  FIST               1       0     560       2       1
+  THUMBS_UP          0       0      16     601       0
+  NONE               0       0       0       0     635
+
+Held out s3: 1686 frames, accuracy 96.7%
+  OPEN_PALM     93.8%  (320 frames)
+  INDEX_POINT   95.6%  (274 frames)
+  FIST          97.3%  (411 frames)
+  THUMBS_UP    100.0%  (354 frames)
+  NONE          96.0%  (327 frames)
+  confusion (rows = true, columns = predicted):
+                OPEN_P  INDEX_    FIST  THUMBS    NONE
+  OPEN_PALM        300       0       0       0      20
+  INDEX_POINT        0     262       3       0       9
+  FIST               4       0     400       0       7
+  THUMBS_UP          0       0       0     354       0
+  NONE              12       0       1       0     314
+
+Mean leave-one-session-out accuracy: 98.6%
+Final model: 26682 frames after augmentation
+Saved final model (trained on all sessions) to models\gesture_rf.joblib
